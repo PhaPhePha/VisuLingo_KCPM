@@ -1,0 +1,56 @@
+name: VisuLingo CI & SonarQube Analysis
+
+on:
+  push:
+    branches:
+      - main
+      - 'feature/**'
+      - 'bugfix/**'
+      - 'test/**'
+  pull_request:
+    branches:
+      - main
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-typecheck:
+    name: Build & Typecheck (Client + Server)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies (Root, Client, Server)
+        run: npm run install:all
+
+      - name: TypeScript static typecheck
+        run: npm run typecheck
+
+      - name: Build Client & Server
+        run: npm run build
+
+  sonarqube:
+    name: SonarQube Cloud Static Analysis
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository (full history for Sonar blame)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run SonarQube Cloud Scan
+        uses: SonarSource/sonarqube-scan-action@v5
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}

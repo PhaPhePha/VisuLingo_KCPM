@@ -10,11 +10,26 @@ build/
 .env.local
 .env.*.local
 
-# IDE
+# IDE & Office temporary lock files
 .vscode/
 .idea/
 *.swp
 *.swo
+~$*
+
+# Postman Local View metadata (keep only portable *.json & README.md in postman/)
+.postman/
+postman/collections/
+postman/documents/
+postman/environments/
+postman/flows/
+postman/globals/
+postman/mocks/
+postman/specs/
+
+# Internal team task allocation notes
+tailieu/Phan_Cong_*
+tailieu/Noi_Bo_*
 
 # OS
 .DS_Store
