@@ -8,14 +8,25 @@ Nhánh: `feature/VL-3-flow4`
 
 - `Sonar_Flow4.md`: ghi chú kết quả và các issue quan sát được tại `momentService.ts`, `HomePage.tsx`, `ExplorePage.tsx`.
 - `sonar_overview.png`: ảnh Dashboard SonarQube của project.
+- `sonar_issues_overview.png`: danh sách issue toàn project.
+- `sonar_momentService_issues.png`, `sonar_momentService_issues_full.png`: issue của `momentService.ts`.
+- `sonar_HomePage_issues.png`: issue của `HomePage.tsx`.
+- `sonar_ExplorePage_issues.png`: issue của `ExplorePage.tsx`.
 
-Ảnh issue chi tiết do người thực hiện chụp được đính kèm vào thẻ Jira VL-3. Số lượng ghi chú cần khớp với ảnh Dashboard/Issues tại thời điểm chụp.
+Ảnh trang Issues tổng quan ghi 166 issue theo bộ lọc/status đang chọn. Ảnh file riêng cho thấy `HomePage.tsx` có 4 issue, `ExplorePage.tsx` có 1 issue, `momentService.ts` có 4 issue.
 
 ## Postman
 
 Collection và Environment gốc của project đã có trong thư mục `postman/` ở root repo. Bộ cá nhân cần import vào Personal Workspace theo `CONTRIBUTING.md`.
 
-Ảnh request/response Flow 4 cần được đính kèm vào Jira sau khi backend local và PostgreSQL chạy ổn. Lần chạy hiện tại đã xác nhận GET feed trả `200 OK` và danh sách rỗng; POST Create Moment trả lỗi database `28P01` do credentials local chưa khớp. Không ghi POST là pass.
+Ảnh request/response Flow 4:
+
+- `postman_create_snap_201.png`: tạo Snap, HTTP 201.
+- `postman_react_200.png`: thả cảm xúc, HTTP 200.
+- `postman_comment_201.png`: bình luận, HTTP 201.
+- `postman_delete_200.png`: xóa Snap, HTTP 200.
+
+GET feed `200 OK` đã được xác nhận trong lần chạy trước. `jira_task_VL4.png` lưu mô tả và trạng thái thẻ công việc.
 
 ## SRS và giao diện
 
