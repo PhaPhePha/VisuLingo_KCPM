@@ -1462,7 +1462,9 @@
               ],
               "path": [
                 "api",
-                "moments"
+                "moments",
+                "{{momentId}}",
+                "comments"
               ]
             },
             "auth": {
