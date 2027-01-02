@@ -22,11 +22,12 @@ Collection và Environment gốc của project đã có trong thư mục `postma
 Ảnh request/response Flow 4:
 
 - `postman_create_snap_201.png`: tạo Snap, HTTP 201.
+- `postman_list_moments_200.png`: xem feed, HTTP 200, test 1/1 pass; dữ liệu feed đang rỗng.
 - `postman_react_200.png`: thả cảm xúc, HTTP 200.
 - `postman_comment_201.png`: bình luận, HTTP 201.
 - `postman_delete_200.png`: xóa Snap, HTTP 200.
 
-GET feed `200 OK` đã được xác nhận trong lần chạy trước. `jira_task_VL4.png` lưu mô tả và trạng thái thẻ công việc.
+`jira_task_VL4.png` lưu mô tả và trạng thái thẻ công việc.
 
 ## SRS và giao diện
 
