@@ -31,4 +31,4 @@ Collection và Environment gốc của project đã có trong thư mục `postma
 
 ## SRS và giao diện
 
-Nội dung nhóm nên ghép trên Google Docs theo quy định trong `CONTRIBUTING.md`. Wireframe tạo trong lúc chuẩn bị không được trình bày như ảnh giao diện thật. Ảnh chụp ứng dụng thực tế cần được thêm vào mục 4.1 sau khi có file ảnh và kiểm tra đúng phiên bản đang chạy.
+`SRS_VisuLingo_Phan_Thanh_Phu_3.6-3.8_va_4.1.docx` và bản PDF là phần trích từ SRS nhóm do Ngô Thanh Phú rà soát. Nội dung nhóm vẫn cần được ghép trên Google Docs theo quy định trong `CONTRIBUTING.md`.
