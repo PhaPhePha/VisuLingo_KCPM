@@ -37,8 +37,12 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/health",
-              "host": ["{{baseUrl}}"],
-              "path": ["health"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "health"
+              ]
             },
             "description": "Kiểm tra sức khỏe dịch vụ (`SRS Mục 4.4`)."
           }
@@ -76,8 +80,14 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/api/auth/time",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "auth", "time"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "time"
+              ]
             },
             "description": "Lấy thời gian chuẩn UTC từ máy chủ để tính Streak và chống gian lận đồng hồ client."
           }
@@ -124,8 +134,14 @@
             },
             "url": {
               "raw": "{{baseUrl}}/api/auth/register",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "auth", "register"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
             },
             "description": "Đăng ký tài khoản người dùng mới (mật khẩu tối thiểu 8 ký tự). Tự động lưu `{{targetUserId}}`."
           }
@@ -173,8 +189,14 @@
             },
             "url": {
               "raw": "{{baseUrl}}/api/auth/login",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "auth", "login"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
             },
             "description": "Đăng nhập tài khoản User thường. Tự động lưu JWT vào biến môi trường `{{userToken}}`."
           }
@@ -218,8 +240,14 @@
             },
             "url": {
               "raw": "{{baseUrl}}/api/auth/login",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "auth", "login"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
             },
             "description": "Đăng nhập bằng tài khoản Admin mặc định (`admin@visulingo.com` / `password123`). Tự động lưu JWT vào `{{adminToken}}`."
           }
@@ -258,8 +286,14 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/api/auth/me",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "auth", "me"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "me"
+              ]
             },
             "description": "Xem thông tin hồ sơ người dùng đang đăng nhập."
           }
@@ -281,8 +315,14 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/api/auth/profile",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "auth", "profile"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "profile"
+              ]
             },
             "description": "Bí danh `/api/auth/profile` tương đương `/api/auth/me`."
           }
@@ -304,8 +344,14 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/api/auth/streak",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "auth", "streak"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "streak"
+              ]
             },
             "description": "Đọc thông tin chuỗi ngày học liên tiếp (Streak) hiện tại của người dùng."
           }
@@ -327,8 +373,14 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/api/auth/streak",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "auth", "streak"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "streak"
+              ]
             },
             "description": "Ghi nhận hoạt động học tập trong ngày UTC hiện tại để tăng/giữ/reset Streak."
           }
@@ -361,8 +413,15 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/api/auth/users/search?q=tester",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "auth", "users", "search"],
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "users",
+                "search"
+              ],
               "query": [
                 {
                   "key": "q",
@@ -432,8 +491,13 @@
             },
             "url": {
               "raw": "{{baseUrl}}/api/detections",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "detections"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "detections"
+              ]
             },
             "description": "Tải ảnh lên để nhận diện vật thể bằng AI (chấp nhận cả Khách không token hoặc User có Bearer token). Lưu ý: Chọn file ảnh ở tab `Body -> form-data -> image` trước khi gửi. Tự động lưu `{{imageId}}` và `{{imageUrl}}`."
           }
@@ -459,8 +523,14 @@
             },
             "url": {
               "raw": "{{baseUrl}}/api/detection/analyze",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "detection", "analyze"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "detection",
+                "analyze"
+              ]
             },
             "description": "Bí danh `/api/detection/analyze`, cấu hình mặc định No Auth để kiểm thử luồng Khách (Guest)."
           }
@@ -494,8 +564,14 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/api/vocab/search?q=apple",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "vocab", "search"],
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "vocab",
+                "search"
+              ],
               "query": [
                 {
                   "key": "q",
@@ -517,8 +593,14 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/api/vocabulary/search?q=book",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "vocabulary", "search"],
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "vocabulary",
+                "search"
+              ],
               "query": [
                 {
                   "key": "q",
@@ -582,8 +664,13 @@
                 },
                 "url": {
                   "raw": "{{baseUrl}}/api/saved-words",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "saved-words"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "saved-words"
+                  ]
                 },
                 "description": "Lưu từ vào sổ từ vựng bằng `word` hoặc `vocabularyId` (lưu ý: từ phải có trong bảng `vocabularies` trước — hãy chạy `Lookup Vocabulary ?q=apple` ở Flow 2 trước). Tự động lưu `{{savedWordId}}` & `{{vocabularyId}}`."
               }
@@ -625,8 +712,13 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/saved-words?page=1&limit=20&q=",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "saved-words"],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "saved-words"
+                  ],
                   "query": [
                     {
                       "key": "page",
@@ -664,8 +756,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/saved-words/check?word=apple",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "saved-words", "check"],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "saved-words",
+                    "check"
+                  ],
                   "query": [
                     {
                       "key": "word",
@@ -698,8 +796,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/saved-words/{{savedWordId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "saved-words", "{{savedWordId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "saved-words",
+                    "{{savedWordId}}"
+                  ]
                 },
                 "description": "Xóa một bản ghi từ đã lưu khỏi sổ từ vựng của chính mình."
               }
@@ -754,8 +858,13 @@
                 },
                 "url": {
                   "raw": "{{baseUrl}}/api/collections",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "collections"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections"
+                  ]
                 },
                 "description": "Tạo bộ sưu tập ảnh mới (tối đa 20 bộ/người, không trùng tên). Tự động lưu `{{collectionId}}`."
               }
@@ -777,8 +886,13 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/collections",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "collections"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections"
+                  ]
                 },
                 "description": "Xem danh sách các bộ sưu tập của người dùng đang đăng nhập."
               }
@@ -800,8 +914,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/collections/{{collectionId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "collections", "{{collectionId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}"
+                  ]
                 },
                 "description": "Xem chi tiết bộ sưu tập kèm danh sách ảnh và các vật thể đã nhận diện."
               }
@@ -832,8 +952,14 @@
                 },
                 "url": {
                   "raw": "{{baseUrl}}/api/collections/{{collectionId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "collections", "{{collectionId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}"
+                  ]
                 },
                 "description": "Cập nhật tên, emoji chủ đề, mô tả, trạng thái công khai hoặc ảnh bìa của bộ sưu tập."
               }
@@ -864,8 +990,15 @@
                 },
                 "url": {
                   "raw": "{{baseUrl}}/api/collections/{{collectionId}}/images",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "collections", "{{collectionId}}", "images"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "images"
+                  ]
                 },
                 "description": "Thêm ảnh vào bộ sưu tập thông qua `imageId` hoặc `analysisId` (phiên phân tích còn hạn 30 phút; tối đa 50 ảnh/bộ)."
               }
@@ -887,8 +1020,15 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/collections/{{collectionId}}/vocabulary",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "collections", "{{collectionId}}", "vocabulary"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "vocabulary"
+                  ]
                 },
                 "description": "Tổng hợp danh sách từ vựng nhận diện được trong toàn bộ ảnh của bộ sưu tập."
               }
@@ -910,8 +1050,16 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/collections/{{collectionId}}/images/{{imageId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "collections", "{{collectionId}}", "images", "{{imageId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "images",
+                    "{{imageId}}"
+                  ]
                 },
                 "description": "Gỡ một ảnh ra khỏi bộ sưu tập."
               }
@@ -933,8 +1081,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/collections/{{collectionId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "collections", "{{collectionId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}"
+                  ]
                 },
                 "description": "Xóa bộ sưu tập (và tự động dọn ảnh mồ côi nếu không thuộc bộ sưu tập nào khác)."
               }
@@ -961,8 +1115,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/images/{{imageId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "images", "{{imageId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "images",
+                    "{{imageId}}"
+                  ]
                 },
                 "description": "Xem thông tin chi tiết ảnh và các vật thể nhận diện gắn với ảnh."
               }
@@ -984,8 +1144,15 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/images/{{imageId}}/file?type=original",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "images", "{{imageId}}", "file"],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "images",
+                    "{{imageId}}",
+                    "file"
+                  ],
                   "query": [
                     {
                       "key": "type",
@@ -1013,16 +1180,9 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('HTTP 200 OK', function () {",
-                  "    pm.response.to.have.status(200);",
-                  "});",
-                  "if (pm.response.code === 200) {",
-                  "    const json = pm.response.json();",
-                  "    pm.expect(json.moments).to.be.an('array');",
-                  "    if (json.moments.length > 0 && !pm.environment.get('momentId')) {",
-                  "        pm.environment.set('momentId', json.moments[0].id);",
-                  "    }",
-                  "}"
+                  "pm.test('HTTP 200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Response JSON có mảng moments', function () { pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'); pm.expect(pm.response.json().moments).to.be.an('array'); });",
+                  "if (pm.response.code === 200 && pm.response.json().moments.length > 0) pm.environment.set('momentId', pm.response.json().moments[0].id);"
                 ]
               }
             }
@@ -1035,8 +1195,13 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/api/moments?limit=50",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "moments"],
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "moments"
+              ],
               "query": [
                 {
                   "key": "limit",
@@ -1056,15 +1221,9 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('HTTP 201 Created', function () {",
-                  "    pm.response.to.have.status(201);",
-                  "});",
-                  "if (pm.response.code === 201) {",
-                  "    const json = pm.response.json();",
-                  "    if (json.moment && json.moment.id) {",
-                  "        pm.environment.set('momentId', json.moment.id);",
-                  "    }",
-                  "}"
+                  "pm.test('HTTP 201 Created', function () { pm.response.to.have.status(201); });",
+                  "pm.test('Response JSON có moment và id', function () { pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'); pm.expect(pm.response.json().moment.id).to.be.a('string').and.not.empty; });",
+                  "if (pm.response.code === 201 && pm.response.json().moment?.id) pm.environment.set('momentId', pm.response.json().moment.id);"
                 ]
               }
             }
@@ -1093,8 +1252,13 @@
             },
             "url": {
               "raw": "{{baseUrl}}/api/moments",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "moments"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "moments"
+              ]
             },
             "description": "Đăng khoảnh khắc Snap lên bảng tin kèm danh sách nhãn từ vựng. Tự động lưu `{{momentId}}`."
           }
@@ -1118,11 +1282,30 @@
             },
             "url": {
               "raw": "{{baseUrl}}/api/moments/{{momentId}}/react",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "moments", "{{momentId}}", "react"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "moments",
+                "{{momentId}}",
+                "react"
+              ]
             },
             "description": "Thả cảm xúc `heart` hoặc `fire` vào một bài Snap."
-          }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Response JSON có bộ đếm cảm xúc', function () { const body=pm.response.json(); pm.expect(body).to.have.property('reactions'); pm.expect(body.reactions).to.have.property('fire'); pm.expect(body.reactions).to.have.property('heart'); });"
+                ]
+              }
+            }
+          ]
         },
         {
           "name": "Add Comment to Moment (FR-MOM-05)",
@@ -1143,11 +1326,30 @@
             },
             "url": {
               "raw": "{{baseUrl}}/api/moments/{{momentId}}/comments",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "moments", "{{momentId}}", "comments"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "moments",
+                "{{momentId}}",
+                "comments"
+              ]
             },
             "description": "Gửi bình luận vào bài Snap (nội dung `text` không được rỗng)."
-          }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 201 Created', function () { pm.response.to.have.status(201); });",
+                  "pm.test('Response JSON có comment', function () { pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'); pm.expect(pm.response.json()).to.have.property('comment'); });"
+                ]
+              }
+            }
+          ]
         },
         {
           "name": "Delete Moment (FR-MOM-06)",
@@ -1166,11 +1368,130 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/api/moments/{{momentId}}",
-              "host": ["{{baseUrl}}"],
-              "path": ["api", "moments", "{{momentId}}"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "moments",
+                "{{momentId}}"
+              ]
             },
             "description": "Xóa bài Snap (theo SRS chỉ tác giả hoặc Admin mới được xóa — dùng để kiểm thử lỗi `C-01` khi bỏ Bearer token)."
-          }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Response JSON xác nhận xóa', function () { pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'); pm.expect(pm.response.json().success).to.eql(true); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Create Moment - Missing imageUrl (400)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/moments",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "moments"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{userToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"authorName\": \"Tester KCPM - negative case\",\n  \"caption\": \"Thiếu ảnh\",\n  \"tagThemeId\": \"classic\",\n  \"vocabTags\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 400 Bad Request', function () { pm.response.to.have.status(400); });",
+                  "pm.test('Error response is JSON with message', function () { pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'); const body=pm.response.json(); pm.expect(body.message || body.error || body.code).to.be.ok; });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Add Comment - Empty text (400)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/moments/{{momentId}}/comments",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "moments",
+                "{{momentId}}",
+                "comments"
+              ]
+            },
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"authorName\": \"Tester KCPM - negative case\",\n  \"text\": \"\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 400 Bad Request', function () { pm.response.to.have.status(400); });",
+                  "pm.test('Error response is JSON with message', function () { pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'); const body=pm.response.json(); pm.expect(body.message || body.error || body.code).to.be.ok; });"
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -1198,8 +1519,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/users?page=1&limit=20&q=&status=&role=",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "users"],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "users"
+                  ],
                   "query": [
                     {
                       "key": "page",
@@ -1256,8 +1583,15 @@
                 },
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/users/{{targetUserId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "users", "{{targetUserId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "users",
+                    "{{targetUserId}}"
+                  ]
                 },
                 "description": "Đổi vai trò (`user` | `admin`) hoặc trạng thái (`active` | `locked`) của người dùng. Có ghi vào `audit_logs`."
               }
@@ -1279,8 +1613,15 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/users/{{targetUserId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "users", "{{targetUserId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "users",
+                    "{{targetUserId}}"
+                  ]
                 },
                 "description": "Xóa tài khoản người dùng (không được tự xóa chính mình `CANNOT_DELETE_SELF` hoặc xóa admin cuối cùng `LAST_ADMIN_CONSTRAINT`)."
               }
@@ -1323,8 +1664,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/vocabulary?page=1&limit=20&q=&status=",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "vocabulary"],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "vocabulary"
+                  ],
                   "query": [
                     {
                       "key": "page",
@@ -1374,8 +1721,15 @@
                 },
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/vocabulary/{{vocabularyId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "vocabulary", "{{vocabularyId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "vocabulary",
+                    "{{vocabularyId}}"
+                  ]
                 },
                 "description": "Chỉnh sửa nghĩa tiếng Việt, phiên âm IPA, câu ví dụ và trạng thái duyệt của từ vựng."
               }
@@ -1402,8 +1756,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/label-mappings?page=1&limit=50&q=",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "label-mappings"],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "label-mappings"
+                  ],
                   "query": [
                     {
                       "key": "page",
@@ -1469,8 +1829,14 @@
                 },
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/label-mappings",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "label-mappings"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "label-mappings"
+                  ]
                 },
                 "description": "Tạo quy tắc ánh xạ nhãn mới (cặp `raw_label + language` là duy nhất -> `409 DUPLICATE_LABEL_MAPPING`). Tự động lưu `{{labelMappingId}}`."
               }
@@ -1501,8 +1867,15 @@
                 },
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/label-mappings/{{labelMappingId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "label-mappings", "{{labelMappingId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "label-mappings",
+                    "{{labelMappingId}}"
+                  ]
                 },
                 "description": "Cập nhật nhãn đích hoặc bật/tắt trạng thái `isActive` của ánh xạ nhãn."
               }
@@ -1524,8 +1897,15 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/label-mappings/{{labelMappingId}}",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "label-mappings", "{{labelMappingId}}"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "label-mappings",
+                    "{{labelMappingId}}"
+                  ]
                 },
                 "description": "Xóa quy tắc ánh xạ nhãn AI."
               }
@@ -1552,8 +1932,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/settings",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "settings"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "settings"
+                  ]
                 },
                 "description": "Xem danh sách các khóa cấu hình hệ thống trong bảng `app_settings`."
               }
@@ -1584,8 +1970,14 @@
                 },
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/settings",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "settings"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "settings"
+                  ]
                 },
                 "description": "Cập nhật giá trị cấu hình hệ thống (`confidence_threshold`, `max_upload_mb`, `rate_limit_per_min`, `max_collections_per_user`, `max_images_per_collection`)."
               }
@@ -1607,8 +1999,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/stats",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "stats"]
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "stats"
+                  ]
                 },
                 "description": "Lấy số liệu thống kê tổng quan hệ thống và Top 10 từ được lưu nhiều nhất."
               }
@@ -1630,8 +2028,14 @@
                 "header": [],
                 "url": {
                   "raw": "{{baseUrl}}/api/admin/audit-logs?page=1&limit=20&action=&entityType=",
-                  "host": ["{{baseUrl}}"],
-                  "path": ["api", "admin", "audit-logs"],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "admin",
+                    "audit-logs"
+                  ],
                   "query": [
                     {
                       "key": "page",
