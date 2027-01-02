@@ -28,6 +28,8 @@ Collection gốc đã được cập nhật thêm `pm.test` cho cả 5 request c
 - `postman_react_200.png`: thả cảm xúc, HTTP 200.
 - `postman_comment_201.png`: bình luận, HTTP 201.
 - `postman_delete_200.png`: xóa Snap, HTTP 200.
+- `postman_create_missing_image_400.png`: ca lỗi thiếu `imageUrl`, HTTP 400.
+- `postman_comment_empty_400.png`: ca lỗi bình luận rỗng tại `/api/moments/:id/comments`, HTTP 400; Postman tests 2/2 pass.
 
 `jira_task_VL4.png` lưu mô tả và trạng thái thẻ công việc.
 
