@@ -36,3 +36,7 @@ Collection gốc đã được cập nhật thêm `pm.test` cho cả 5 request c
 ## SRS và giao diện
 
 `SRS_VisuLingo_Phan_Thanh_Phu_3.6-3.8_va_4.1.docx` và bản PDF là phần trích từ SRS nhóm do Ngô Thanh Phú rà soát. Nội dung nhóm vẫn cần được ghép trên Google Docs theo quy định trong `CONTRIBUTING.md`.
+## Postman Runner Flow 4
+
+- `postman_runner_flow4_summary.png`: kết quả chạy Flow 4 bằng Runner, 14/14 test đạt, 0 thất bại.
+- `postman_runner_flow4_details.png`: kết quả chi tiết các request chính và hai ca lỗi 400; DELETE trả 200.

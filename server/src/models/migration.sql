@@ -220,6 +220,9 @@ CREATE TABLE IF NOT EXISTS moments (
   created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
 );
 
+-- Keep existing local databases compatible with the comment endpoints.
+ALTER TABLE moments ADD COLUMN IF NOT EXISTS comments JSONB NOT NULL DEFAULT '[]'::jsonb;
+
 CREATE INDEX IF NOT EXISTS idx_moments_user_id ON moments(user_id);
 CREATE INDEX IF NOT EXISTS idx_moments_created_at ON moments(created_at DESC);
 
