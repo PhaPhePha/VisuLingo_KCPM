@@ -19,6 +19,8 @@ Nhánh: `feature/VL-3-flow4`
 
 Collection và Environment gốc của project đã có trong thư mục `postman/` ở root repo. Bộ cá nhân cần import vào Personal Workspace theo `CONTRIBUTING.md`.
 
+Collection gốc đã được cập nhật thêm `pm.test` cho cả 5 request chính và 2 ca âm tính: thiếu `imageUrl` (400), bình luận rỗng (400). Import lại `postman/VisuLingo.postman_collection.json` vào Postman để nhận các request mới. Các ca mới chưa được chạy, nên cần chụp response thật trước khi đánh dấu pass.
+
 Ảnh request/response Flow 4:
 
 - `postman_create_snap_201.png`: tạo Snap, HTTP 201.
